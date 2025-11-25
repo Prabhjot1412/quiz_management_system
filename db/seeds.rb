@@ -37,4 +37,6 @@ if question3.blank?
   )
 end
 
+admin = User.create(email: "admin@admin.test", password: '123456', user_role: 'admin')
+puts admin
 puts "Seeds generated Successfully"

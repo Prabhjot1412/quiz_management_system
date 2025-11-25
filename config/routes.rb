@@ -14,6 +14,9 @@ Rails.application.routes.draw do
   root "quiz#index"
 
   resources :quiz do
+    get 'calculate'
     resources :questions
   end
+
+  get '/admin', to: 'admin#index'
 end

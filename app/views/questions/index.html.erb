@@ -1,4 +1,4 @@
-<div class="container">
+<div class="container" data-controller='questions'>
   <h1> <%= @quiz.name%></h1>
 
   <% @quiz.questions.each_with_index do |question, index| %>
@@ -6,4 +6,6 @@
       <%= render partial: question.question_type, locals: { question:, index: } %>
     </div>
   <%end%>
+
+  <button class='btn btn-outline-primary' quiz-id='<%= @quiz.id %>' data-action='questions#checkQuestions'> Submit </button>
 </div>

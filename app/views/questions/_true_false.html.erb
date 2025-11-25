@@ -1,3 +1,6 @@
 <div class='m-2'>
   <span><%= index +1 %>. <%= question.question_text %> </span>
+
+  <input type='radio' id="<%=question.id%>" name='<%=question.id%>' value='true' question-type='true_false'> <span class = 'mr-2'> True </span>
+  <input type='radio' id="<%=question.id%>" name='<%=question.id%>' value='false' question-type='true_false'> <span> False </span>
 </div>
