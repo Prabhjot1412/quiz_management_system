@@ -1,4 +1,4 @@
-class QuestionsController < ApplicationCotroller
+class QuestionsController < ApplicationController
   before_action :set_quiz
 
   def index

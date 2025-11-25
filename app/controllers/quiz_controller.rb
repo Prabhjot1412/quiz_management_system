@@ -1,4 +1,4 @@
-class QuizController < ApplicationCotroller
+class QuizController < ApplicationController
   def index
   end
 end

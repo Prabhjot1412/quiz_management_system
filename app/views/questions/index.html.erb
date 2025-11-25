@@ -1,0 +1,9 @@
+<div class="container">
+  <h1> <%= @quiz.name%></h1>
+
+  <% @quiz.questions.each_with_index do |question, index| %>
+    <div>
+      <%= render partial: question.question_type, locals: { question:, index: } %>
+    </div>
+  <%end%>
+</div>

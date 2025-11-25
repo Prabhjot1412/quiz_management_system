@@ -9,20 +9,32 @@
 #   end
 
 quiz = Quiz.find_or_create_by(name: 'Harry Potter Trivia')
-quiz.questions.create!(
-  question_type: 0,
-  question_text: "what is the name of the Main protagonist",
-  answer: "harry potter"
-)
 
-quiz.questions.create!(
-  question_type: 1,
-  question_text: "what is the name of the main Antagonist",
-  choices: [ "voldemort", "Ron Weasealy", "all", "none"]
-)
+question1 = quiz.questions.find_by(question_text: "what is the name of the Main protagonist")
+if question1.blank?
+  quiz.questions.create!(
+    question_type: 0,
+    question_text: "what is the name of the Main protagonist",
+    answer: "harry potter"
+  )
+end
 
-quiz.questions.create!(
-  question_type: 2,
-  question_text: "Is Harry in Griffindor",
-  answer: true
-)
+question2 = quiz.questions.find_by(question_text: "what is the name of the main Antagonist")
+if question2.blank?
+  quiz.questions.create!(
+    question_type: 1,
+    question_text: "what is the name of the main Antagonist",
+    choices: { "voldemort": true, "Ron Weasealy": false, "all": false, "none": false }
+  )
+end
+
+question3 = quiz.questions.find_by(question_text: "Is Harry in Griffindor")
+if question3.blank?
+  quiz.questions.create!(
+    question_type: 2,
+    question_text: "Is Harry in Griffindor",
+    answer_bool: true
+  )
+end
+
+puts "Seeds generated Successfully"

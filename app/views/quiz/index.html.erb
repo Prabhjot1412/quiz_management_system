@@ -1,0 +1,9 @@
+<div class="container">
+  <h1> Quizzes </h1>
+
+  <div class="mt-2">
+    <% Quiz.all.each do |quiz| %>
+      <%= render partial: 'quiz', locals: { quiz: } %>
+    <% end %>
+  </div>
+</div>
