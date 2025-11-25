@@ -9,11 +9,12 @@ The quize management sytem is an application that allows it's users to perform f
   - A `users` table, with devise for admin panel.
 
 - [x] Create routes and controllers for UI
-- [ ] Add UI for questions, quzzies and admin panel
-- [ ] Add stymulus logic and an endpoint for calculating answers.
+- [x] Add UI for questions, quzzies and admin panel
+- [x] Add stymulus logic and an endpoint for calculating answers.
 
-## 3. Extra
+## 3. Extra (if I had extra time)
 
 - [ ] Prettify everything with bootstrap in css
 - [ ] Arrange all the links in a navbar
 - [ ] Add rspecs for testing endpoints.
+- [ ] allow adding more questions in quiz from admin panel

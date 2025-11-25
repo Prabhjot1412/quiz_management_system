@@ -3,7 +3,7 @@
 
   <div class='container p-2'>
     <% question.choices.keys.each_with_index do |choice_name, index| %>
-        <input id='<%=question.id%>-<%=index%>' type='checkbox' question-type='mcqs'><span class='ml-2'><%= choice_name %></span>
+        <input id='<%=question.id%>' type='checkbox' question-type='mcqs' value='<%=choice_name%>'><span class='ml-2'><%= choice_name %></span>
     <% end %>
   </div>
 </div>

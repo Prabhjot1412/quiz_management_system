@@ -11,7 +11,7 @@ export default class extends Controller {
 
       if (question_type === "mcqs") {
         if (answer.checked) {
-          answers_array.push({ id: answer.id, value: answer.checked });
+          answers_array.push({ id: answer.id, value: answer.value });
         }
       } else if (question_type === "true_false") {
         if (answer.checked) {
@@ -23,7 +23,7 @@ export default class extends Controller {
     });
     
     fetch(`/quiz/${quizId}/calculate`, {
-      method: "GET",
+      method: "POST",
       headers: {
         "Content-Type": "application/json",
         "Accept": "application/json",

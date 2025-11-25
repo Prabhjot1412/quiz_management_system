@@ -14,7 +14,7 @@ Rails.application.routes.draw do
   root "quiz#index"
 
   resources :quiz do
-    get 'calculate'
+    post 'calculate'
     resources :questions
   end
 
